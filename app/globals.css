@@ -1,5 +1,50 @@
 @import "tailwindcss";
 
+
+
+
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #09090f;
+  font-family: Inter, Arial, sans-serif;
+}
+
+::selection {
+  background: #9333ea;
+  color: white;
+}
+
+
+/* Smooth page scrolling */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
 :root {
   --background: #ffffff;
   --foreground: #171717;
