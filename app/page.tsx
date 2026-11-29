@@ -306,7 +306,7 @@ function App() {
   professionals and contribute to creative projects.
   Let's connect!
 </p>
-          <a  href="https://wa.me/91XXXXXXXXXX?text=Hi%20Rohit%2C%20I%20came%20across%20your%20portfolio%20and%20I%27m%20interested%20in%20discussing%20a%20video%20editing%20internship%20opportunity."
+          <a  href="https://wa.me/9953524978?text=Hi%20Rohit%2C%20I%20came%20across%20your%20portfolio%20and%20I%27m%20interested%20in%20discussing%20a%20video%20editing%20internship%20opportunity."
   
             className="inline-block mt-10 bg-purple-600 hover:bg-purple-700 px-9 py-4 rounded-xl font-semibold transition">
            Contact Me on WhatsApp ↗
